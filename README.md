@@ -14,8 +14,9 @@ The site was developed with a focus on performance, animations, and high-quality
 - [Author](#author)
 - [License](#license)
 
+<br>
 
-## Features 🚀
+## Features 
 
 ### 🎨 UI & Animations
 - Elegant, modular typography system  
@@ -50,7 +51,7 @@ The site was developed with a focus on performance, animations, and high-quality
 
 <br>
 
-## Folder Structure 📁
+## Folder Structure 
 ```
 📦 new_portfolio_frontend
 ├─ 📁 public
@@ -91,7 +92,7 @@ The site was developed with a focus on performance, animations, and high-quality
 <br>
 
 
-## Installation & Setup 🧩
+## Installation & Setup 
 
 ### 1️⃣ Clone Repository
 
@@ -123,7 +124,7 @@ npm run build
 <br>
 
 
-## Generate Sitemap 🗺️ 
+## Generate Sitemap  
 
 ### 🔍 1. Build with Source Maps
 
@@ -142,7 +143,7 @@ npm run analyze
 ---
 
 
-## Mail Service API 🔧
+## Mail Service API 
 
 Contact requests are handled via:
 
@@ -161,7 +162,7 @@ The service is located at:
 <br>
 
 
-## Author 🧑‍💻
+## Author 
 
 **Adrian Enßlin**  
 Fullstack & DevSecOps Engineer  
