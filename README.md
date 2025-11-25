@@ -167,7 +167,7 @@ The service is located at:
 **Adrian Enßlin**  
 Fullstack & DevSecOps Engineer  
 Web: https://adrianensslin.de  
-GitHub: *add your link here*
+GitHub: https://github.com/EnsslinAdrian
 
 ---
 
