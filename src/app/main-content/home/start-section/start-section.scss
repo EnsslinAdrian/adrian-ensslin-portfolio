@@ -39,6 +39,10 @@ h1 {
   font-size: 170px;
   margin: 0;
   text-align: center;
+text-shadow:
+    0 0 10px rgba(0, 0, 0, 0.85),
+    0 0 25px rgba(0, 0, 0, 0.6),
+    0 0 35px rgba(0, 0, 0, 0.45);
 
   @media (max-width: 1200px) {
     font-size: 140px;
@@ -55,4 +59,31 @@ h1 {
   @media (max-width: 480px) {
     font-size: 50px;
   }
+}
+
+.underheadline {
+  color: var(--white);
+  font-size: 16px;
+  text-align: center;
+    text-shadow:
+    0 0 8px rgba(0, 0, 0, 0.8),
+    0 0 18px rgba(0, 0, 0, 0.55);
+
+
+  @media (max-width: 480px) {
+    font-size: 16px;
+  }
+}
+
+.headline-container {
+  background-color: var(--white-10);
+  border: 1px solid var(--white-20);
+  height: 40px;
+  box-sizing: border-box;
+  padding: 0px 20px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.6));
 }

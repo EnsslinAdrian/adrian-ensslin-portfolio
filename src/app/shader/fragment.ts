@@ -10,7 +10,7 @@ export const particleFragment = /* glsl */ `
     float dist = length(uv);
 
     // weicher, runder Glow
-    float alpha = smoothstep(0.5, 0.0, dist) * vAlpha;
+    float alpha = 0.6 * smoothstep(0.5, 0.0, dist) * vAlpha;
 
     gl_FragColor = vec4(uColor, alpha);
   }
