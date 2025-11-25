@@ -1,0 +1,96 @@
+<section>
+  <div class="content-wrapper" fadeUp>
+    <app-headline-btn text="Technologien"></app-headline-btn>
+    <h2 style="margin: 20px 0px; text-align: center;">Was ich kann – und warum</h2>
+    <app-typografie text="Ich arbeite an der Schnittstelle von Code, Infrastruktur und Sicherheit.
+  Tools und Frameworks wähle ich nicht nach Trend, sondern nach Relevanz.
+  Mir geht es darum, Dinge verständlich, skalierbar und sicher umzusetzen." size="small" color="white-70"
+      [weight]="400" [align]="'center'">
+    </app-typografie>
+
+    <div class="skills-container">
+      <div class="item item1" skillAnimate>
+        @for (item of skills; track $index) {
+        <div class="skills">
+          <div class="skill">
+            <div class="skill-info">
+              <app-typografie style="position: relative; z-index: 2;" [text]="item.name" size="xmedium" color="white"
+                [weight]="600" [align]="'left'"></app-typografie>
+              <app-typografie style="position: relative; z-index: 2;" [text]="item.detail" size="small" color="white-70"
+                [weight]="400" [align]="'left'"></app-typografie>
+            </div>
+
+            <span>{{item.skill}}%</span>
+            <div class="fill" [style.width.%]="item.skill"></div>
+          </div>
+        </div>
+        }
+      </div>
+      <div class="item item2">
+        <div class="skills-icons-container">
+          @for (item of frontendSkills; track $index) {
+          <div [style.left.px]="0 + $index * 30" [style.zIndex]="10 - $index" class="skill-icon"><img src="{{item}}"
+              alt=""></div>
+          }
+        </div>
+        <div class="description-skill">
+          <app-typografie text="Frontend" size="xmedium" color="white" [weight]="600" [align]="'left'"></app-typografie>
+          <app-typografie
+            text="Ich entwickle performante, wartbare Interfaces mit klarer Struktur und technischem Tiefgang – von Design-System bis Interaktionslogik."
+            size="small" color="white-70" [weight]="400" [align]="'left'"></app-typografie>
+          <app-typografie text="Angular | GSAP | Three.js | Git" size="small" color="white-70" [weight]="400"
+            [align]="'left'"></app-typografie>
+        </div>
+      </div>
+      <div class="item item3">
+        <div class="skills-icons-container">
+          @for (item of backendSkills; track $index) {
+          <div style="bottom: 0;" [style.left.px]="0 + $index * 30" [style.zIndex]="10 - $index" class="skill-icon"><img
+              src="{{item}}" alt=""></div>
+          }
+        </div>
+        <div class="description-skill">
+          <app-typografie text="Backend" size="xmedium" color="white" [weight]="600" [align]="'left'"></app-typografie>
+          <app-typografie
+            text="Ich konzipiere APIs, Datenmodelle und Systemlogik mit Fokus auf Effizienz, Sicherheit und Skalierbarkeit – sauber getrennt, stabil aufgebaut."
+            size="small" color="white-70" [weight]="400" [align]="'left'"></app-typografie>
+          <app-typografie text="Python | Django | SQL/PostgreSQL | Redis | Linux | Docker | Cloud" size="small"
+            color="white-70" [weight]="400" [align]="'left'"></app-typografie>
+        </div>
+      </div>
+      <div class="item item4">
+        <div class="skills-icons-container">
+          @for (item of devsecopsSkills; track $index) {
+          <div [style.left.px]="0 + $index * 30" [style.zIndex]="10 - $index" class="skill-icon"><img src="{{item}}"
+              alt=""></div>
+          }
+        </div>
+        <div class="description-skill">
+          <app-typografie text="DevSecOps" size="xmedium" color="white" [weight]="600"
+            [align]="'left'"></app-typografie>
+          <app-typografie
+            text="Ich baue CI/CD-Pipelines, sichere Infrastrukturen und automatisierte Deployments – mit einem klaren Verständnis für Security, Teamwork und Wartbarkeit."
+            size="small" color="white-70" [weight]="400" [align]="'left'"></app-typografie>
+          <app-typografie text="IT Security | CI/CD | Shell Scripting | YAML" size="small" color="white-70"
+            [weight]="400" [align]="'left'"></app-typografie>
+        </div>
+      </div>
+      <div class="item item5">
+        <div class="skills-icons-container">
+          @for (item of additionallySkills; track $index) {
+          <div style="bottom: 0;" [style.left.px]="0 + $index * 30" [style.zIndex]="10 - $index" class="skill-icon"><img
+              src="{{item}}" alt=""></div>
+          }
+        </div>
+        <div class="description-skill">
+          <app-typografie text="Zusätzlich" size="xmedium" color="white" [weight]="600"
+            [align]="'left'"></app-typografie>
+          <app-typografie text="Ich verstehe Datenschutz nicht als Pflicht, sondern als Verantwortung.
+Mit meiner Erfahrung als interner Datenschutzbeauftragter (DSGVO) verbinde ich technische Umsetzung mit rechtlicher Klarheit.
+" size="small"
+            color="white-70" [weight]="400" [align]="'left'"></app-typografie>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

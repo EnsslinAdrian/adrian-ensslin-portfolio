@@ -1,0 +1,38 @@
+  @mixin grid-template($layout) {
+  grid-template-areas: $layout;
+}
+
+@mixin apply-grid() {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(6, 1fr);
+
+  @include grid-template(
+    "item1 item1 item2 item2 item2 item2"
+    "item1 item1 item4 item4 item5 item5"
+    "item3 item3 item6 item6 item7 item7"
+  );
+
+  @media (max-width: 960px) {
+    grid-template-columns: repeat(2, 1fr);
+    @include grid-template(
+      "item2 item2"
+      "item1 item3"
+      "item4 item5"
+      "item6 item7"
+    );
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: repeat(1, 1fr);
+    @include grid-template(
+      "item2"
+      "item1"
+      "item3"
+      "item4"
+      "item5"
+      "item6"
+      "item7"
+    );
+  }
+}

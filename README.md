@@ -1,59 +1,178 @@
-# NewPortfolioFrontend
+# Adrian Enßlin – Portfolio Frontend (Angular · Three.js · GSAP)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.6.
+Welcome to my personal portfolio project.  
+This application showcases my work at the intersection of **Frontend Engineering**, **DevSecOps**, **3D Interaction**, **Security**, and **UX-oriented Software Development**.
 
-## Development server
+The site was developed with a focus on performance, animations, and high-quality interaction design — including custom **Three.js effects**, **GSAP ScrollTrigger**, **responsive components**, and **modular architecture** with Angular 21+.
 
-To start a local development server, run:
+## Table of Contents
+- [Features](#features)
+- [Folder Structure](#folder-structure)
+- [Installation & Setup](#installation--setup)
+- [Generate Sitemap](#generate-sitemap)
+- [Mail Service API](#mail-service-api)
+- [Author](#author)
+- [License](#license)
+
+
+## Features 🚀
+
+### 🎨 UI & Animations
+- Elegant, modular typography system  
+- GSAP ScrollTrigger for smooth on-scroll animations  
+- Custom Fade-Up Directive  
+- Dynamic Progress Bars (Skills)  
+- Responsive layouts for desktop, tablet, and mobile
+
+### 🌀 Three.js Sphere Animation
+- ShaderMaterial (GLSL)
+- Dynamic deformation
+- Raycasting interaction (Mouse/Touch)
+- UnrealBloom post-processing  
+- Smooth orbit controls
+
+### 🛠️ Technology Stack
+- **Angular 20+ (Standalone)**
+- **Three.js 0.181.2**
+- **GSAP + ScrollTrigger**
+- **TypeScript 5.9.3**
+- **Simplex-Noise** for organic deformation
+- **Responsive SCSS Architecture**
+- **Forms with Angular Reactive Forms**
+
+### 🎯 Architecture & DevSecOps Influences  
+- Clean component structure  
+- Reactive form processing  
+- Request service layer (HTTP + Signals-ready)
+- Deployment optimized (ng build + Sitemap Generator)
+
+---
+
+<br>
+
+## Folder Structure 📁
+```
+📦 new_portfolio_frontend
+├─ 📁 public
+│ ├─ fonts/ → Fonts
+│ ├─ img/ → Images & Icons
+│ ├─ videos/ → Background videos
+│ ├─ favicon.ico
+│ ├─ robots.txt
+│ ├─ .htaccess
+│
+├─ 📁 src
+│ ├─ 📁 app
+│ │ ├─ 📁 main-content/ → Main page
+│ │ ├─ 📁 three-content/ → Three.js Sphere + Shader
+│ │ ├─ 📁 shader/ → GLSL Shader files
+│ │ ├─ 📁 shared/ → Reusable UI components
+│ │ │ ├─ text/ → Typography & headings
+│ │ │ ├─ gsap-btn/ → GSAP animated button
+│ │ ├─ 📁 imprint/ → Imprint / Privacy
+│ │
+│ ├─ 📁 directive
+│ │ ├─ fade-up.directive.ts → GSAP Scroll Animation
+│ ├─ 📁 service
+│ │ ├─ mail.service.ts → Mail service
+│ ├─ fonts.scss → Global font definitions
+│ ├─ index.html
+│ ├─ main.ts
+│ ├─ styles.scss
+│
+├─ angular.json
+├─ package.json
+├─ generate-sitemap.js
+├─ README.md
+├─ tsconfig.json
+```
+---
+
+<br>
+
+
+## Installation & Setup 🧩
+
+### 1️⃣ Clone Repository
 
 ```bash
-ng serve
+git clone <repo-url>
+cd new_portfolio_frontend
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 2️⃣ Install Dependencies
 
 ```bash
-ng generate component component-name
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### 3️⃣ Start Dev Server
 
 ```bash
-ng generate --help
+npm start
 ```
 
-## Building
-
-To build the project run:
+### 4️⃣ Production Build
 
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+<br>
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+
+## Generate Sitemap 🗺️ 
+
+### 🔍 1. Build with Source Maps
 
 ```bash
-ng test
+npm run map
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### 📦 2. Bundle Analysis with Source Map Explorer
 
 ```bash
-ng e2e
+npm run analyze
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+<br>
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Mail Service API 🔧
+
+Contact requests are handled via:
+
+```
+POST https://api.example.com/sendMail
+```
+
+The service is located at:
+
+```
+/src/app/services/mail.service.ts
+```
+
+---
+
+<br>
+
+
+## Author 🧑‍💻
+
+**Adrian Enßlin**  
+Fullstack & DevSecOps Engineer  
+Web: https://adrianensslin.de  
+GitHub: *add your link here*
+
+---
+
+<br>
+
+
+## License
+This project is licensed under the **CC BY-NC-ND 4.0** license.  
+Please see the [LICENSE](./LICENSE) file for full details.

@@ -1,0 +1,19 @@
+@if (open) {
+<div class="mobile-menu-overlay" (click)="onOverlayClick()">
+
+  <div class="mobile-menu"
+       [class.open]="open"
+       (click)="$event.stopPropagation()">
+
+    <nav class="onest-font">
+      <a (click)="toggleMenu()" href="#über_mich">Über mich</a>
+      <a (click)="toggleMenu()" href="#skills">Skills</a>
+      <a (click)="toggleMenu()" href="#projekte">Projekte</a>
+      <a (click)="toggleMenu()" href="#beratung">Beratung</a>
+      <a (click)="toggleMenu()" href="#kontakt">Kontakt</a>
+    </nav>
+
+  </div>
+
+</div>
+} 

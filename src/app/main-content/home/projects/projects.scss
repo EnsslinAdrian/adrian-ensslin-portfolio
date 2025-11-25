@@ -1,0 +1,137 @@
+section {
+  width: 100%;
+  background: var(--light-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content-wrapper {
+  height: 100%;
+  width: 100%;
+  max-width: var(--max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  box-sizing: border-box;
+  padding: 50px 20px;
+
+  @media (max-width: 960px) {
+    padding: 50px 10px;
+  }
+}
+
+.controller-container {
+  margin-top: 0px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.projects-container {
+  height: auto;
+  width: 100%;
+  display: flex;
+  gap: 30px;
+  justify-content: start;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.project {
+  height: auto;
+  width: 400px;
+  background-color: var(--light-gray);
+  border-radius: 20px;
+  margin-top: 50px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  padding: 20px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @media (max-width: 480px) {
+    width: 100%;
+  }
+}
+
+.description-container {
+  min-height: 110px;
+}
+
+.between-line {
+  border: 1px solid hsla(230, 9%, 13%, 0.247);
+  width: 100%;
+  margin: 20px 0px;
+}
+
+.skills-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+
+  .skill-chip {
+    display: flex;
+    gap: 10px;
+  }
+}
+
+.project-image {
+  height: 200px;
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.project-image img {
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.project-link {
+  text-decoration: none;
+}
+
+.switch-btn-container {
+  display: flex;
+  gap: 10px;
+
+  button {
+    border: none;
+    background-color: var(--white-10);
+    border: 1px solid var(--white-20);
+    border-radius: 5px;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--white-20);
+    }
+  }
+}
+
+.switch-btn-container button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.link-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}

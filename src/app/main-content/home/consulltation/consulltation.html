@@ -1,0 +1,75 @@
+<section>
+  <div class="content-wrapper" fadeUp>
+    <app-headline-btn text="Beratung"></app-headline-btn>
+    <h2 style="margin: 20px 0px; text-align: center;">Bereit für neue Herausforderungen</h2>
+    <app-typografie text="Ich bin offen für neue Projekte, spannende Teams und langfristige Zusammenarbeit – ob im Bereich Fullstack, DevSecOps oder an der Schnittstelle von beidem. <br>
+        Wer fachliche Tiefe, Eigenverantwortung und technische Neugier schätzt, ist hier richtig." size="small"
+      color="white-70" [weight]="400" [align]="'center'"></app-typografie>
+
+
+    <form action="" class="contact-container" [formGroup]="messageForm" (ngSubmit)="onSubmit()">
+      <div class="name-email-container">
+        <label class="input-wrap">
+          <input type="text" placeholder="Name" formControlName="name">
+          @if (messageForm.get('name')?.invalid && (messageForm.get('name')?.touched || messageForm.get('name')?.dirty))
+          {
+          <app-typografie text="Bitte geben Sie Ihren Namen ein." size="xsmall" color="red" [weight]="400"
+            [align]="'left'"></app-typografie>
+          }
+        </label>
+
+        <label class="input-wrap">
+          <input type="email" placeholder="Email" formControlName="email">
+          @if (messageForm.get('email')?.invalid && (messageForm.get('email')?.touched ||
+          messageForm.get('email')?.dirty)) {
+          <app-typografie text="Bitte geben Sie eine gültige E-Mail-Adresse ein." size="xsmall" color="red"
+            [weight]="400" [align]="'left'"></app-typografie>
+          }
+        </label>
+      </div>
+      <textarea class="message-field" name="message" placeholder="Wie kann ich Ihnen helfen?"
+        formControlName="message"></textarea>
+      @if (messageForm.get('message')?.invalid && (messageForm.get('message')?.touched ||
+      messageForm.get('message')?.dirty)) {
+      <app-typografie text="Bitte geben Sie eine Nachricht ein." size="xsmall" color="red" [weight]="400"
+        [align]="'left'"></app-typografie>
+      }
+      <div class="accept">
+        <div class="checkbox-wrapper-4">
+          <input class="inp-cbx" id="morning" type="checkbox" formControlName="checkbox" />
+          <label class="cbx" for="morning"><span>
+              <svg width="12px" height="10px">
+                <use xlink:href="#check-4"></use>
+              </svg></span></label>
+          <svg class="inline-svg">
+            <symbol id="check-4" viewbox="0 0 12 10">
+              <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+            </symbol>
+          </svg>
+        </div>
+        <p>Ich habe die <a href="/datenschutz">Datenschutzrichtlinie</a> gelesen und stimme der Verarbeitung meiner
+          Daten wie beschrieben zu.</p>
+      </div>
+      @if (messageForm.get('checkbox')?.invalid && (messageForm.get('checkbox')?.touched ||
+      messageForm.get('checkbox')?.dirty)) {
+      <app-typografie text="Sie müssen der Datenschutzrichtlinie zustimmen." size="xsmall" color="red" [weight]="400"
+        [align]="'left'"></app-typografie>
+      }
+
+      @if (sueccess()) {
+      <app-typografie text="Ihre Nachricht wurde erfolgreich gesendet." size="small" color="green" [weight]="400"
+        [align]="'left'"></app-typografie>
+      }
+
+      @if (error()) {
+      <app-typografie
+        text="Beim Senden Ihrer Nachricht ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut."
+        size="small" color="red" [weight]="400" [align]="'left'"></app-typografie>
+      }
+
+      @if (!sueccess() && !error()) {
+      <button class="submit-btn" type="submit" [disabled]="messageForm.invalid">Kontakt aufnehmen</button>
+      }
+    </form>
+  </div>
+</section>

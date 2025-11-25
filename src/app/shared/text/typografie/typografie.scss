@@ -1,0 +1,80 @@
+.xsmall {
+  font-size: 12px;
+
+  @media (max-width: 480px) {
+    font-size: 10px;
+  }
+}
+.small {
+  font-size: 14px;
+
+  @media (max-width: 480px) {
+    font-size: 12px;
+  }
+}
+
+.medium {
+  font-size: 16px;
+
+  @media (max-width: 480px) {
+    font-size: 14px;
+  }
+}
+
+.xmedium {
+  font-size: 20px;
+
+  @media (max-width: 480px) {
+    font-size: 18px;
+  }
+}
+
+.large {
+  font-size: 42px;
+
+  @media (max-width: 640px) {
+    font-size: 36px;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 24px;
+  }
+}
+
+
+
+.white {
+  color: var(--white);
+}
+
+.white-70 {
+  color: var(--white-70);
+}
+
+.white-80 {
+  color: var(--white-80);
+}
+
+.black {
+  color: var(--light-black);
+}
+
+.black-70 {
+  color: var(--light-black-70);
+}
+
+.green {
+  color: var(--success-color);
+}
+
+.red {
+  color: var(--danger-color);
+}
+
+.blue {
+  color: #3F8672;
+}
+
+p {
+  margin: 0;
+}

@@ -1,0 +1,22 @@
+<header>
+  <div class="content-wrapper">
+    <img (click)="route_to_start()" class="logo" src="/img/logo/aden_logo.svg" alt="Logo">
+
+    <nav class="onest-font">
+      <a href="#über_mich">Über mich</a>
+      <a href="#skills">Skills</a>
+      <a href="#projekte">Projekte</a>
+      <a href="#beratung">Beratung</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <button class="menu-btn" (click)="toggleMenu()" [class.open]="isOpen">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+<app-menu-mobile [open]="isOpen" (closeMenu)="toggleMenu()"></app-menu-mobile>

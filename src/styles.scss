@@ -1,1 +1,55 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'fonts.scss';
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+:root {
+  --light-black: #1F2025;
+  --light-black-70: rgba(31, 32, 37, 0.7);
+  --white: #FFFFFF;
+  --white-10: rgba(255, 255, 255, 0.1);
+  --white-20: rgba(255, 255, 255, 0.2);
+  --white-70: rgba(255, 255, 255, 0.7);
+  --white-80: rgba(255, 255, 255, 0.8);
+  --light-gray: #E8E8E8;
+  --btn-green: #3F8672;
+  --btn-green-70: rgba(63, 134, 114, 0.7);
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --green-gradient: linear-gradient(90deg,rgba(63, 134, 114, 1) 0%, rgba(167, 234, 218, 1) 50%, rgba(63, 134, 114, 1) 100%);
+  --black-gradient: linear-gradient(180deg,rgba(0, 5, 7, 1) 0%, rgba(31, 32, 37, 1) 100%);
+  --ease-in-out-quart: cubic-bezier(0.77, 0, 0.175, 1);
+
+  --max-width: 1480px;
+}
+
+.onest-font {
+  font-family: 'Onest';
+}
+
+h2 {
+  font-family: 'Onest';
+  font-size: 36px;
+  margin: 0;
+  color: var(--white);
+
+  @media (max-width: 480px) {
+    font-size: 28px;
+  }
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0px 1000px transparent inset !important; /* Hintergrund dauerhaft setzen */
+    -webkit-text-fill-color: var(--white-70) !important; /* Schriftfarbe setzen */
+    caret-color: #333 !important; /* Cursor-Farbe */
+    transition: background-color 5000s ease-in-out 0s !important;
+}

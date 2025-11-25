@@ -4,9 +4,12 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
+    "build": "ng build && node generate-sitemap.js",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "sitemap": "node generate-sitemap.js",
+    "map": "ng build --source-map=true",
+    "analyze": "npx source-map-explorer --no-border-checks dist/new_portfolio_frontend/browser/main-*.js"
   },
   "prettier": {
     "printWidth": 100,
@@ -28,7 +31,11 @@
     "@angular/forms": "^20.3.0",
     "@angular/platform-browser": "^20.3.0",
     "@angular/router": "^20.3.0",
+    "gsap": "^3.13.0",
     "rxjs": "~7.8.0",
+    "simplex-noise": "^4.0.3",
+    "sitemap": "^9.0.0",
+    "three": "^0.181.2",
     "tslib": "^2.3.0"
   },
   "devDependencies": {
@@ -36,12 +43,14 @@
     "@angular/cli": "^20.3.6",
     "@angular/compiler-cli": "^20.3.0",
     "@types/jasmine": "~5.1.0",
+    "@types/three": "^0.181.0",
     "jasmine-core": "~5.9.0",
     "karma": "~6.4.0",
     "karma-chrome-launcher": "~3.2.0",
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
+    "source-map-explorer": "^2.5.3",
     "typescript": "~5.9.2"
   }
 }

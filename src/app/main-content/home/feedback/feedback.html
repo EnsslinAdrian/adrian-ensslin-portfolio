@@ -1,0 +1,33 @@
+<section>
+  <div class="content-wrapper" fadeUp>
+    <div class="feedback-section">
+      <app-headline-btn text="Feedback"></app-headline-btn>
+      <h2 style="margin: 20px; text-align: center;">Feedback aus Projekten</h2>
+      <app-typografie text="Klarheit, Verlässlichkeit und Kommunikation – das sind die Dinge, die in jedem Projekt den Unterschied machen." size="small"
+      color="white-70" [weight]="400" [align]="'center'"></app-typografie>
+
+      <div class="feedback-container">
+        <div class="bg-color"></div>
+        @for (slide of slides; let i = $index; track $index) {
+        <div class="slide" [ngStyle]="{ transform: getTransform(i) }">
+          <app-typografie [text]="feedbacks[i].text" size="xsmall" color="black" [weight]="400"
+            [align]="'left'"></app-typografie>
+          <div class="team-container">
+            <div class="line"></div>
+            <app-typografie [text]="feedbacks[i].partner" size="small" color="black-70" [weight]="600"
+              [align]="'left'"></app-typografie>
+          </div>
+        </div>
+        }
+      </div>
+
+      <div class="btn-container">
+        <img (click)="imgBack()" src="/img/icons/arrows/arrow-left.svg" alt="">
+        <p *ngFor="let slide of slides; let i = index" [style.color]="getPointColor(i)">
+          •
+        </p>
+        <img (click)="imgForward()" src="/img/icons/arrows/arrow-right.svg" alt="">
+      </div>
+    </div>
+  </div>
+</section>

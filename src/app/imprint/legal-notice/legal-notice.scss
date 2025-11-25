@@ -1,0 +1,35 @@
+section {
+  width: 100%;
+  background: var(--light-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content-wrapper {
+  height: 100%;
+  min-height: 100dvh;
+  width: 100%;
+  max-width: var(--max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 50px 20px;
+  font-family: "Onest";
+
+  @media (max-width: 960px) {
+    padding: 50px 10px;
+  }
+}
+
+p {
+  font-family: 'Onest';
+  color: var(--white);
+
+}
+
+a {
+  color: var(--light-blue);
+}

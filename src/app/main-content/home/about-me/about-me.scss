@@ -1,0 +1,86 @@
+@use './grid.scss' as *;
+
+section {
+  height: auto;
+  width: 100%;
+  background: linear-gradient(180deg,rgba(0, 0, 0, 1) 0%, rgba(31, 32, 37, 1) 51%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content-wrapper {
+  height: 100%;
+  width: 100%;
+  max-width: var(--max-width);
+  box-sizing: border-box;
+  padding: 0px 20px;
+  padding-bottom: 50px;
+  position: relative;
+  z-index: 2;
+
+  @media (max-width: 960px) {
+    padding: 0px 10px;
+    padding-bottom: 50px;
+  }
+}
+
+.about-me-container {
+  height: 100%;
+  width: 100%;
+  background-color: var(--light-gray);
+  border-radius: 20px;
+  box-sizing: border-box;
+  padding: 30px 30px;
+  @include apply-grid();
+
+  @media (max-width: 480px) {
+    padding: 20px 20px;
+  }
+}
+
+@for $i from 1 through 7 {
+  .item#{$i} {
+    grid-area: item#{$i};
+  }
+}
+
+.item1,
+.item2,
+.item3,
+.item4,
+.item5,
+.item6,
+.item7 {
+  height: auto;
+  width: 100%;
+  border-radius: 20px;
+}
+
+.item1 img {
+  max-height: 360px;
+  width: 100%;
+  border-radius: 20px;
+  object-position: 20% 30%;
+  object-fit: cover;
+
+  @media (max-width: 960px) {
+    max-height: 280px;
+    object-position: 20% 18%;
+  }
+}
+
+.item4 {
+  display: flex;
+  flex-direction: column;
+}
+
+.between-line {
+  border: 1px solid hsla(230, 9%, 13%, 0.247);
+  width: 100%;
+  margin: 20px 0px;
+
+  @media (max-width: 480px) {
+    margin: 10px 0px;
+  }
+}

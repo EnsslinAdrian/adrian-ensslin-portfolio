@@ -1,0 +1,59 @@
+<section>
+  <div class="content-wrapper" fadeUp>
+    <app-headline-btn text="Portfolio"></app-headline-btn>
+    <h2 style="margin: 20px 0px;">Projekte, die zeigen, wie ich arbeite</h2>
+    <div class="controller-container">
+      <app-typografie
+        text="Ausgewählte Projekte, bei denen ich Fullstack- und DevSecOps-Verantwortung übernommen habe."
+        size="small" color="white-70" [weight]="400" [align]="'left'"></app-typografie>
+
+      <div class="switch-btn-container">
+        <button (click)="slideLeft()" [disabled]="isAtStart"><img src="/img/icons/arrows/arrow-left.svg"
+            alt=""></button>
+        <button (click)="slideRight()" [disabled]="isAtEnd"><img src="/img/icons/arrows/arrow-right.svg"
+            alt=""></button>
+      </div>
+    </div>
+
+    <div class="projects-container" #slider>
+      @for (item of projects; track $index) {
+      <div class="project">
+        <app-typografie [text]="item.title" size="xmedium" color="black" [weight]="600"
+          [align]="'left'"></app-typografie>
+        <div class="between-line"></div>
+        <div class="description-container">
+          <app-typografie [text]="item.description" size="small" color="black-70" [weight]="400"
+            [align]="'left'"></app-typografie>
+        </div>
+
+        <div class="skills-container">
+          @for (skill of item.skills; track $index) {
+          <div class="skill-chip">
+            <app-typografie text="{{skill}}" size="small" color="black" [weight]="600"
+              [align]="'center'"></app-typografie>
+            <app-typografie text="|" size="small" color="blue" [weight]="600" [align]="'center'"></app-typografie>
+          </div>
+          }
+        </div>
+
+        <div class="project-image">
+          <img [src]="item.image" alt="Project Image">
+        </div>
+
+        <div class="between-line"></div>
+
+        <div class="link-container">
+          @if (item.githubUrl) {
+            <app-gsap-project-btn text="Github" [link]="item.githubUrl"></app-gsap-project-btn>
+          }
+          @if (item.liveTestUrl) {
+            <app-gsap-project-btn text="Live testen" [link]="item.liveTestUrl"></app-gsap-project-btn>
+          }
+        </div>
+
+        </div>
+      }
+    </div>
+
+  </div>
+</section>
